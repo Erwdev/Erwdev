@@ -18,7 +18,7 @@
 
 ## 🛠️ Tech Stack
 
-*Not claiming mastery here, these are the stacks I've actually gotten my hands dirty with across coursework, competitions, and side projects. Some I know deep(lies), some I'm still learning by doing.*
+*Not claiming mastery here, these are the stacks I've actually gotten my hands dirty with across coursework, competitions, and side projects. Some I know deep(lies), some I'm still learning by doing.I intend to add marker to indicate proficiency level*
 
 ### 💻 Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -42,18 +42,25 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black)
 ![Prefect](https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) (🧪)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) 
 
 ### 🗄️ Databases & Storage
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white) (🧪)
+![Pinecone](https://img.shields.io/badge/Pinecone-242627?style=for-the-badge&logo=pinecone&logoColor=white) (🧪)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white) (🧪)
 
 ### ☁️ DevOps & Infra
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) (🧪)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) (🧪)
 
 ### 🧰 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -62,6 +69,16 @@
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white) (🧪)
+![Langfuse](https://img.shields.io/badge/Langfuse-17B8A6?style=for-the-badge&logo=langfuse&logoColor=white) (🧪)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white) (🧪)
+
+**📇 Badge Index**
+
+| Marker | Meaning |
+|--------|---------|
+| (🧪 currently exploring) | 🚧 **WIP** — tech I'm hands-on with right now while building [FinRAG](https://github.com/Erwdev/FinRAG). Learning by doing, not shipped and not claimed as mastered. |
+| *(no marker)* | Tech I've already used in coursework, competitions, or finished projects. |
 
 ---
 
@@ -71,6 +88,7 @@
 
 | Project | Type | Status | Role | Tech Stack | Summary | Link |
 |---------|------|--------|------|------------|---------|------|
+| FinRAG | AI / Data Engineering | 🚧 WIP | Solo — Architecture, Backend & Frontend | Python, FastAPI, Prefect, dbt, BigQuery, Pinecone, Next.js, React, TailwindCSS, Terraform, Cloudflare AI Gateway, Neon Postgres, Upstash Redis, Clerk, Langfuse, Sentry, Docker | Private crypto portfolio copilot: batch ELT into a BigQuery warehouse with dbt, chunk embeddings in Pinecone, and a guardrailed RAG pipeline served by one FastAPI service and a Next.js terminal dashboard | [GitHub](https://github.com/Erwdev/FinRAG) |
 | Automated Shoreline Change Monitoring Pipeline | Data Engineering | ✅ In Production | Pipeline Architect | PyTorch, ConvLSTM-UNet, Prefect, GitHub Actions, Cloudflare R2, GEE API, Sanity | ML data pipeline forecasting coastal shoreline change from Sentinel-2 imagery, feeding a public WebGIS dashboard | [GitHub](https://github.com/itkarimunkemujan/Shoreline-Kemujan) |
 | Vanguard-NLP | AI Engineering (Competition) | 🚧 In Progress | Architecture Lead | Google Gemini, LangSmith, Python | LLM tool to standardize risk register files (PDF/Excel), with LangSmith tracking and evaluation of LLM responses | [GitHub](https://github.com/erlmf/vanguard-nlp) |
 | Class Project RPL | Backend | ✅ Complete | Repo Owner, PM, Auth Developer | NestJS, Jest, ESLint, K6, PostgreSQL, Postman | Modular monolith backend for an internal apparatus management system, built the auth module and led sprint planning and load testing | [GitHub](https://github.com/Erwdev/integration-modul-aparat) |
