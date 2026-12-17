@@ -9,16 +9,16 @@
 
 ## 🚀 About Me
 
-- 🌱 Currently learning Data Engineering, Data Science, MLops, Backend, Front-end, Cloud Solutions, creative Coding
-- 👯 Looking to collaborate on projects
-- 🎯 Actively looking for an internship and projects
-- I like doing photography for side quest, Blender3d, video editing Davinci, AE, contact me if u want collaboration on that 
+-  Currently learning Data Engineering, Data Science, MLops, Backend, Front-end, Cloud Solutions, creative Coding
+-  Looking to collaborate on projects
+-  Actively looking for an internship and projects
+-  I like doing photography for side quest, Blender3d, video editing Davinci, AE, contact me if u want collaboration on that 
 
 ---
 
 ## 🛠️ Tech Stack
 
-*Not claiming mastery here, these are the stacks I've actually gotten my hands dirty with across coursework, competitions, and side projects. Some I know deep(lies), some I'm still learning by doing.I intend to add marker to indicate proficiency level*
+*these are the stacks I've actually gotten my hands dirty with across coursework, competitions, and side projects. Some I know deep(lies), some I'm still learning by doing.I intend to add marker to indicate proficiency level*
 
 ### 💻 Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -90,34 +90,26 @@
 
 | Project | Type | Status | Role | Tech Stack | Summary | Link |
 |---------|------|--------|------|------------|---------|------|
-| FinRAG | AI / Data Engineering | 🚧 WIP | Solo — Architecture, Backend & Frontend | Python, FastAPI, Prefect, dbt, BigQuery, Pinecone, Next.js, React, TailwindCSS, Terraform, Cloudflare AI Gateway, Neon Postgres, Upstash Redis, Clerk, Langfuse, Sentry, Docker | Private crypto portfolio copilot: batch ELT into a BigQuery warehouse with dbt, chunk embeddings in Pinecone, and a guardrailed RAG pipeline served by one FastAPI service and a Next.js terminal dashboard | [GitHub](https://github.com/Erwdev/FinRAG) |
-| Automated Shoreline Change Monitoring Pipeline | Data Engineering | ✅ In Production | Pipeline Architect | PyTorch, ConvLSTM-UNet, Prefect, GitHub Actions, Cloudflare R2, GEE API, Sanity | ML data pipeline forecasting coastal shoreline change from Sentinel-2 imagery, feeding a public WebGIS dashboard | [GitHub](https://github.com/itkarimunkemujan/Shoreline-Kemujan) |
-| Vanguard-NLP | AI Engineering (Competition) | 🚧 In Progress | Architecture Lead | Google Gemini, LangSmith, Python | LLM tool to standardize risk register files (PDF/Excel), with LangSmith tracking and evaluation of LLM responses | [GitHub](https://github.com/erlmf/vanguard-nlp) |
-| Class Project RPL | Backend | ✅ Complete | Repo Owner, PM, Auth Developer | NestJS, Jest, ESLint, K6, PostgreSQL, Postman | Modular monolith backend for an internal apparatus management system, built the auth module and led sprint planning and load testing | [GitHub](https://github.com/Erwdev/integration-modul-aparat) |
-| Website Tourism KKN | Frontend / UI-UX | ✅ Live | Frontend Developer | Next.js, Figma, Sanity, PostHog, Vercel | End-to-end rebuild of a community tourism website from Figma to production, with a CMS kept simple for non-technical maintainers | [Site](https://tourism.karimunkemujan.com) |
-| NeurIPS 2025 - Polymer Property Prediction | Deep Learning | ✅ Complete | ML Developer | PyTorch, ChemBERTa, GNN, Weights & Biases | Fine-tuned ChemBERTa and used GNN embeddings to predict polymer chemical properties, tracked with WandB | [GitHub](https://github.com/Erwdev/FINAL-DEEP-LEARNING) |
-| DATAVIDIA ITB 2025 | Time Series Forecasting | ✅ Complete | Team Member | Bayesian models, LSTM, ARIMA, Prophet | Multivariate commodity price forecasting across Indonesian regions using seasonal-trend-residual decomposition | - |
-| ANAVA UGM | ML Competition | ✅ Complete | Team Member | XGBoost, LightGBM, Python | Multi-class classification on a 4GB ridership dataset with heavily overlapping classes | - |
-| FinLog | Mobile App | ✅ Complete | Mobile Developer (UI) | Dart, Flutter, Gemini API | Expense tracker with natural language input parsed via the Gemini API | [GitHub](https://github.com/Apps-FinLog/FinLog) |
-| TB-CXR Detection | Computer Vision | ✅ Complete | Repo Owner | Python, Streamlit, Digital Image Processing | Tuberculosis detection from chest X-ray images, deployed and live on Streamlit | [Demo](https://tb-detection-pcd-k3.streamlit.app/) |
-| Smart Expense NLP | API / ML Ops | ✅ Complete (Partial Scope) | Project Owner | FastAPI, Uvicorn, BERT, NER | Fine-tuned BERT for NER-based expense parsing, deployed as an API for a mobile app | [GitHub](https://github.com/Erwdev/smart-expense-nlp) |
-| BulaksumurRide | Web App | ✅ Complete (Reduced Scope) | Full Stack Developer | Next.js, JavaScript, MongoDB, Kafka | Modular monolith ride-sharing system built for a scalable system design class, finished with 2 of the planned API endpoints | [GitHub](https://github.com/erlmf/bulaksumurRide-repo) |
-| Sijinak | Web App | ✅ Complete | Backend Developer | Laravel, PHP, MySQL, Docker | Classroom project implementing pagination logic within Laravel's MVC architecture, first exposure to Docker | [GitHub](https://github.com/sigidhanafi/sijinak) |
-| MM1 DES Simulation | Simulation | ✅ Complete | Developer | C++ | Discrete Event Simulation for an M/M/1 queueing system, group assignment | [GitHub](https://github.com/Erwdev/mm1-des-simulation) |
-
+| FinRAG | AI / Data Engineering | 🚧 WIP | Solo, Architecture, Backend & Frontend | Prefect, dbt, BigQuery, Pinecone, Terraform | Guardrailed RAG copilot over a batch ELT crypto portfolio warehouse. | [GitHub](https://github.com/Erwdev/FinRAG) |
+| Integrated Career Day 2026 (UGM ICD) | Frontend / Web App | ✅ Live | IT Division Founder & Developer | Astro, TailwindCSS, Grafana Faro, Cloudflare R2 | Static job fair site with venue map and in-browser Job Matcher quiz. | - |
+| Automated Shoreline Change Monitoring Pipeline | Data Engineering | ✅ In Production | Pipeline Architect | ConvLSTM-UNet, Google Earth Engine, GitHub Actions | Forecasts coastal shoreline change from Sentinel-2 imagery for a public WebGIS dashboard. | [GitHub](https://github.com/itkarimunkemujan/Shoreline-Kemujan) |
+| Vanguard-NLP | AI Engineering (Competition) | 🚧 In Progress | Architecture Lead | Google Gemini, LangSmith | LLM tool that standardizes PDF and Excel risk registers with tracked evaluation. | [GitHub](https://github.com/erlmf/vanguard-nlp) |
+| Class Project RPL | Backend | ✅ Complete | Repo Owner, PM, Auth Developer | NestJS, Jest, K6 | Modular monolith backend for apparatus management, with auth module and load testing. | [GitHub](https://github.com/Erwdev/integration-modul-aparat) |
+| Website Tourism KKN | Frontend / UI-UX | ✅ Live | Frontend Developer | Next.js, Sanity, PostHog, Figma | Community tourism website rebuilt from Figma to production with a simple CMS. | [Site](https://tourism.karimunkemujan.com) |
+| NeurIPS 2025 - Polymer Property Prediction | Deep Learning | ✅ Complete | ML Developer | ChemBERTa, GNN, Weights & Biases | Predicts polymer chemical properties using fine-tuned ChemBERTa and GNN embeddings. | [GitHub](https://github.com/Erwdev/FINAL-DEEP-LEARNING) |
+| DATAVIDIA ITB 2025 | Time Series Forecasting | ✅ Complete | Team Member | Prophet, ARIMA, Bayesian models | Multivariate commodity price forecasting across Indonesian regions using trend decomposition. | - |
+| ANAVA UGM | ML Competition | ✅ Complete | Team Member | XGBoost, LightGBM | Multi-class classification on a 4GB ridership dataset with overlapping classes. | - |
+| FinLog | Mobile App | ✅ Complete | Mobile Developer (UI) | Flutter, Dart | Expense tracker with natural language input parsed by an LLM. | [GitHub](https://github.com/Apps-FinLog/FinLog) |
+| TB-CXR Detection | Computer Vision | ✅ Complete | Repo Owner | Streamlit, Digital Image Processing | Tuberculosis detection from chest X-ray images, deployed live. | [Demo](https://tb-detection-pcd-k3.streamlit.app/) |
+| Smart Expense NLP | API / ML Ops | ✅ Complete (Partial Scope) | Project Owner | FastAPI, BERT, NER | BERT NER expense parser deployed as an API for a mobile app. | [GitHub](https://github.com/Erwdev/smart-expense-nlp) |
+| BulaksumurRide | Web App | ✅ Complete (Reduced Scope) | Full Stack Developer | MongoDB, Kafka | Modular monolith ride-sharing system, finished with two planned endpoints. | [GitHub](https://github.com/erlmf/bulaksumurRide-repo) |
+| Sijinak | Web App | ✅ Complete | Backend Developer | Laravel, Docker | Classroom Laravel project on pagination logic, first exposure to Docker. | [GitHub](https://github.com/sigidhanafi/sijinak) |
+| MM1 DES Simulation | Simulation | ✅ Complete | Developer | C++ | Discrete event simulation of an M/M/1 queueing system. | [GitHub](https://github.com/Erwdev/mm1-des-simulation) |
 ---
 
 ## 📊 GitHub Stats
 
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
-
-  <div style="flex: 1 1 300px; max-width: 400px;">
-    <img src="https://github-readme-stats.vercel.app/api?username=erwdev&show_icons=true&theme=tokyonight&locale=en" alt="erwdev" />
-  </div>
-
-  <div style="flex: 1 1 300px; max-width: 400px;">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erwdev&layout=compact&theme=tokyonight" alt="Top Languages" />
-  </div>
 
   <div style="flex: 1 1 300px; max-width: 400px;">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=erwdev&theme=tokyonight" alt="erwdev" />
